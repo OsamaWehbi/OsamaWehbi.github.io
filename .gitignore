@@ -1,0 +1,6 @@
+.claude/
+*.aux
+*.log
+*.out
+Thumbs.db
+.DS_Store

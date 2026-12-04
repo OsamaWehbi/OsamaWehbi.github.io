@@ -1,0 +1,156 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.65in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{ragged2e}
+\usepackage{parskip}
+
+\definecolor{accent}{RGB}{0,51,102}
+\definecolor{darkgray}{RGB}{60,60,60}
+\definecolor{lightblue}{rgb}{0.3, 0.6, 0.9}
+\hypersetup{pdftitle={Osama Wehbi - CV}, pdfauthor={Osama Wehbi}, pdfsubject={Curriculum Vitae}, pdfcreator={}, pdfproducer={}, colorlinks=true, linkcolor=lightblue, urlcolor=lightblue, citecolor=lightblue}
+
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\vspace{-3pt}{\color{accent}\titlerule[1pt]}\vspace{2pt}]
+\titlespacing{\section}{0pt}{6pt}{2pt}
+\titleformat{\subsection}{\bfseries}{}{0em}{}
+\titlespacing{\subsection}{0pt}{4pt}{1pt}
+
+\newcommand{\bluehref}[2]{\href{#1}{\underline{#2}}}
+\newcommand{\entryheader}[3]{\noindent\textbf{#1} \hfill \textit{#3}\\ \textit{#2}\par\vspace{1pt}}
+\setlist[itemize]{leftmargin=1.1em, itemsep=1pt, topsep=2pt, parsep=0pt}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\begin{document}
+\begin{center}
+  {\Huge \textbf{Osama Wehbi}}\\[5pt]
+  {\large Ph.D., Computer Engineering (AI Security) \textbar\ AI Consultant, IVADO}\\[4pt]
+  \bluehref{mailto:osama.wehbi97@gmail.com}{osama.wehbi97@gmail.com} \quad $\vert$ \quad
+  Montr\'eal, Qu\'ebec, Canada \\[2pt]
+  \bluehref{https://osamawehbi.github.io}{osamawehbi.github.io} \quad $\vert$ \quad \bluehref{https://www.linkedin.com/in/osama-wehbi}{LinkedIn} \quad $\vert$ \quad
+  \bluehref{https://scholar.google.com/citations?user=6AMEO3cAAAAJ&hl=en&oi=ao}{Google Scholar} \quad $\vert$ \quad \bluehref{https://github.com/OsamaWehbi}{GitHub}
+\end{center}
+
+\section*{Research Profile}
+AI Consultant at IVADO and Ph.D. in Computer Engineering from Polytechnique Montr\'eal (December 2026, \textbf{Prix d'excellence}), specializing in the security of distributed and edge learning systems. My research develops defenses against backdoor and data poisoning attacks across the full federated learning lifecycle, from data sanitization to post-deployment model recovery. I have 12 peer-reviewed publications in IEEE journals and conferences, including \textit{IEEE Transactions on Network Science and Engineering}, \textit{IEEE Internet of Things Journal}, and \textit{IEEE Communications Surveys \& Tutorials}, and a Best Paper Award at ICSC 2024.
+
+\section*{Research Interests}
+Security of distributed, cloud, and edge learning systems \; \textbullet \; Trustworthy AI \; \textbullet \; Adversarial machine learning \; \textbullet \; Intrusion detection \; \textbullet \; Game-theoretic security mechanisms
+
+\section*{Education}
+\entryheader{Ph.D., Computer Engineering (Cybersecurity for AI)}{Polytechnique Montr\'eal, Canada}{Sept. 2022 -- Dec. 2026}
+\begin{itemize}
+  \item Dissertation \textit{Detecting and Mitigating Backdoor Attacks in Federated Learning}, defended December 2026
+  \item Awarded the \textbf{Prix d'excellence}
+  \item Cumulative GPA 3.64/4.0
+  \item Graduate coursework includes Intrusion Detection and Monitoring, Cyber Threat Management and Hunting, Introduction to Artificial Intelligence, and Doctoral Research Strategies in Engineering
+\end{itemize}
+\vspace{3pt}
+\entryheader{M.S., Computer Science}{Lebanese American University (LAU), Beirut, Lebanon}{2020 -- Aug. 2022}
+\begin{itemize}
+  \item Cumulative GPA 3.33/4.0
+  \item Coursework includes Network Security, Network Science, Data Science, Real-Time Systems, and Topics in Data Visualization
+\end{itemize}
+\vspace{3pt}
+\entryheader{Professional Master's in Business Management, Information Systems Management}{Universit\'e Libanaise, Tripoli, Lebanon}{2020}
+\begin{itemize}
+  \item Coursework included Database Management Systems, Intelligent Systems, Data Warehousing and Mining, and Information Retrieval Systems
+\end{itemize}
+\vspace{3pt}
+\entryheader{B.S., Business Administration (Business Computer)}{Universit\'e Libanaise, Tripoli, Lebanon}{2017 -- 2019}
+\begin{itemize}
+  \item Cumulative average 70.53/100 (Good). Coursework included Data Structures, Object-Oriented Programming, Networking, Data Security, and Operating Systems
+\end{itemize}
+
+
+\section*{Professional Experience}
+\entryheader{AI Consultant}{IVADO, Montr\'eal, Canada}{Dec. 2026 -- Present}
+\begin{itemize}
+  \item Advise organizations on the trustworthy, secure, and responsible adoption of AI.
+\end{itemize}
+
+\section*{Research Experience}
+\entryheader{Doctoral Researcher, AI Security \& Federated Learning}{Polytechnique Montr\'eal, Canada}{Sept. 2022 -- Dec. 2026}
+\begin{itemize}
+  \item Conduct research in \textbf{AI security}, with emphasis on defending distributed AI systems against backdoor and data poisoning attacks.
+  \item Built a multi-layer defense for federated learning covering \textbf{pre-training}, \textbf{in-training}, and \textbf{post-training} backdoor mitigation, together with a decentralized trust and reputation framework.
+  \item Developed a decentralized \textbf{Mutual Trust} framework that combines evidence fusion, reputation management, and game theory for secure collaboration among participants (\textit{IEEE Internet of Things Journal}).
+  \item Implemented and evaluated every method in Python and PyTorch on MNIST, Fashion-MNIST, GTSRB, BTSC, and CIFAR-10 under IID and non-IID settings and multiple attack scenarios.
+  \item Ran large experiment campaigns on Digital Research Alliance of Canada clusters (Slurm) and automated result collection into tables and figures with Python scripts and GNU Parallel.
+  \item Collaborate with multidisciplinary teams on fairness, trustworthy AI, and resource-aware federated learning.
+\end{itemize}
+\vspace{3pt}
+\entryheader{Research Assistant}{Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), Abu Dhabi, UAE}{Nov. 2022 -- May 2024}
+\begin{itemize}
+  \item Researched trustworthy, fair, and secure federated learning for large-scale IoT and smart-city environments.
+  \item Designed ensemble-based security analytics methods for detecting free-riders and malicious participants, leading to the \textbf{IEEE ICSC 2024 Best Paper Award}.
+  \item Developed decentralized trust, reputation, and client-selection mechanisms that improve robustness against unreliable, adversarial, and low-quality participants.
+\end{itemize}
+\vspace{3pt}
+\entryheader{Research Assistant}{Lebanese American University (LAU), Beirut, Lebanon}{2020 -- 2022}
+\begin{itemize}
+  \item Led a research initiative on intelligent IoT client selection for machine learning using game-theoretic models.
+  \item Conducted literature reviews, formulated mathematical models, and presented findings on model training optimization.
+\end{itemize}
+
+
+\section*{Teaching Experience}
+\entryheader{Part-Time Faculty Member, Computer Science Program}{Lebanese American University, Beirut, Lebanon}{2020 -- 2022}
+\begin{itemize}
+  \item Taught undergraduate computer science courses in the Department of Computer Science and Mathematics (School of Arts \& Sciences) across the Fall 2020--21, Spring 2020--21, and Spring 2021--22 semesters.
+\end{itemize}
+\vspace{3pt}
+\entryheader{Teaching Assistant}{Lebanese American University, Beirut, Lebanon}{2020 -- 2022}
+\begin{itemize}
+  \item Ran labs and tutorials for computer science courses, graded assignments and exams, facilitated discussions, and guided students on projects.
+\end{itemize}
+
+
+\section*{Publications}
+\subsection*{Peer-reviewed publications as first author}
+\begin{enumerate}[label={[\arabic*]}, leftmargin=2.3em, itemsep=1.5pt, topsep=2pt, series=pubs]
+  \item \textbf{O. Wehbi}, S. Arisdakessian, O. Abdel Wahab, A. Mourad, and H. Otrok, ``Mitigating one-to-N backdoor attacks in federated learning,'' in \textit{Proc. Int. Conf. Federated Learning and Intelligent Computing Systems (FLICS)}, 2026, pp. 72--80.
+  \item \textbf{O. Wehbi}, S. Arisdakessian, M. Guizani, O. Abdel Wahab, A. Mourad, H. Otrok, H. Al Khzaimi, and B. Ouni, ``Enhancing mutual trustworthiness in federated learning for data-rich smart cities,'' \textit{IEEE Internet of Things Journal}, vol. 12, no. 3, pp. 3105--3117, 2024.
+  \item \textbf{O. Wehbi}, S. Arisdakessian, O. Abdel Wahab, H. Otrok, S. Otoum, A. Mourad, and M. Guizani, ``FedMint: Intelligent bilateral client selection in federated learning with newcomer IoT devices,'' \textit{IEEE Internet of Things Journal}, vol. 10, no. 23, pp. 20884--20898, 2023.
+  \item \textbf{O. Wehbi}, O. Abdel Wahab, A. Mourad, H. Otrok, H. Alkhzaimi, and M. Guizani, ``Towards mutual trust-based matching for federated learning client selection,'' in \textit{Proc. IEEE IWCMC}, 2023, pp. 1112--1117.
+  \item \textbf{O. Wehbi}, S. Arisdakessian, O. Abdel Wahab, H. Otrok, S. Otoum, and A. Mourad, ``Towards bilateral client selection in federated learning using matching game theory,'' in \textit{Proc. IEEE GLOBECOM}, 2022, pp. 1--6.
+\end{enumerate}
+\subsection*{Peer-reviewed collaborations}
+\begin{enumerate}[label={[\arabic*]}, leftmargin=2.3em, itemsep=1.5pt, topsep=2pt, resume*=pubs]
+  \item S. Arisdakessian, \textbf{O. Wehbi}, O. Abdel Wahab, A. Mourad, H. Otrok, and M. Guizani, ``Designing federated learning marketplaces: Incentives, network dynamics, and decentralized learning,'' \textit{IEEE Transactions on Network Science and Engineering}, 2026.
+  \item S. Arisdakessian, \textbf{O. Wehbi}, O. Abdel Wahab, A. Mourad, H. Otrok, and M. Guizani, ``A two-level Dirichlet framework for heterogeneous federated network,'' \textit{IEEE Transactions on Network Science and Engineering}, 2025.
+  \item S. Arisdakessian, \textbf{O. Wehbi}, O. Abdel Wahab, A. Mourad, and H. Otrok, ``Towards Vox Populi in federated learning: A fair and inclusive client selection framework,'' \textit{IEEE Transactions on Artificial Intelligence}, 2025.
+  \item S. Arisdakessian, O. Abdel Wahab, \textbf{O. Wehbi}, A. Mourad, and H. Otrok, ``Improving class-level fairness under non-IID data distributions in federated learning,'' in \textit{Proc. IEEE ICDCS Workshops}, 2025, pp. 740--747.
+  \item S. Arisdakessian, O. Abdel Wahab, \textbf{O. Wehbi}, A. Mourad, and H. Otrok, ``Detecting free-riders in federated learning using an ensemble of similarity distance metrics,'' in \textit{Proc. Intelligent Cybersecurity Conf. (ICSC)}, 2024, pp. 245--252 (\textbf{Best Paper Award}).
+  \item S. Arisdakessian, O. Abdel Wahab, \textbf{O. Wehbi}, A. Mourad, and H. Otrok, ``Trustworthy hierarchical federated learning for digital healthcare,'' in \textit{Proc. IEEE AIoT Congress}, 2024, pp. 60--62.
+  \item H. Sami et al. (incl. \textbf{O. Wehbi}), ``The Metaverse: Survey, trends, novel pipeline ecosystem and future directions,'' \textit{IEEE Communications Surveys \& Tutorials}, vol. 26, no. 4, pp. 2914--2960, 2024.
+\end{enumerate}
+\noindent\textit{Citation metrics and the full list are on \bluehref{https://scholar.google.com/citations?user=6AMEO3cAAAAJ&hl=en&oi=ao}{Google Scholar} (190+ citations).}
+
+\section*{Awards and Recognition}
+\begin{itemize}
+  \item \textbf{Prix d'excellence}, Ph.D. in Computer Engineering, Polytechnique Montr\'eal, 2026
+  \item \textbf{Best Paper Award}, Intelligent Cybersecurity Conference (ICSC 2024), Valencia, Spain
+  \item \textbf{Session Chair}, IEEE IWCMC 2023, Marrakech, Morocco
+  \item \textbf{Peer Reviewer Recognition}, \textit{IEEE Transactions on Services Computing}, 2024
+\end{itemize}
+
+
+\section*{Professional Service}
+\begin{itemize}
+  \item Peer reviewer for \textit{IEEE Transactions on Services Computing} and \textit{IEEE Transactions on Network and Service Management} (2023 -- present)
+  \item Session Chair, IEEE IWCMC 2023
+\end{itemize}
+
+
+\section*{Technical Skills}
+\textbf{Programming} \; Python, Bash, SQL, Java, C/C++, MATLAB\\[1pt]
+\textbf{AI security} \; Adversarial machine learning, federated learning security, backdoor detection, data poisoning defense, trustworthy AI\\[1pt]
+\textbf{ML/AI} \; PyTorch, TensorFlow, Scikit-learn, FedML, PySyft, NumPy, Pandas\\[1pt]
+\textbf{Systems and tools} \; Linux, Docker, Kubernetes, Slurm/HPC clusters, Wireshark, Snort, Elastic Stack (ELK)\\[1pt]\noindent\textbf{Languages} \; English (fluent), French (intermediate), Arabic (native)
+
+\end{document}

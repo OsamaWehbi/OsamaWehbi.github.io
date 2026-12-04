@@ -1,0 +1,9 @@
+{
+  "name": "Osama Wehbi",
+  "short_name": "O. Wehbi",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fbfbfd",
+  "theme_color": "#4f46e5",
+  "icons": [{ "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
