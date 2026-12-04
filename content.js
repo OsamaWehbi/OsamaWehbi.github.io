@@ -53,7 +53,7 @@ window.SITE = {
 
   news: [
     { date: "Dec 2026", text: "🎓 Graduated with a <b>Ph.D. in Computer Engineering</b> from Polytechnique Montréal, awarded the <b>Prix d'excellence</b>." },
-    { date: "Dec 2026", text: "Joined <b>IVADO</b> as an <b>AI Consultant</b>." },
+    { date: "Nov 2026", text: "Joined <b>IVADO</b> as an <b>AI Consultant</b>." },
     { date: "2026", text: "<i>Mitigating one-to-N backdoor attacks in federated learning</i> published at <b>IEEE FLICS 2026</b>." },
     { date: "2026", text: "<i>Designing federated learning marketplaces</i> published in <b>IEEE TNSE</b>." },
     { date: "2024", text: "🏆 <b>Best Paper Award</b> at the Intelligent Cybersecurity Conference (ICSC 2024), Valencia." }
@@ -74,7 +74,7 @@ window.SITE = {
     {
       role: "AI Consultant",
       org: "IVADO", url: "https://ivado.ca/",
-      date: "Dec 2026 – Present", location: "Montréal, Canada",
+      date: "Nov 2026 – Present", location: "Montréal, Canada",
       desc: "Advising organizations on trustworthy, secure and responsible adoption of AI.",
       tags: ["AI Strategy", "AI Security", "Trustworthy AI"]
     },
