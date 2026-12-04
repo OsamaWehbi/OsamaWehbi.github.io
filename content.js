@@ -27,7 +27,7 @@ window.SITE = {
   },
 
   about: [
-    "I am an <b>AI Consultant at IVADO</b> and hold a Ph.D. in Computer Engineering from <b>Polytechnique Montréal</b> (2026, <b>Prix d'excellence</b>). I specialize in <b>AI security</b>, <b>adversarial machine learning</b> and <b>federated learning security</b>.",
+    "I am an <b>AI Consultant at IVADO</b> and hold a Ph.D. in Computer Engineering from <b>Polytechnique Montréal</b> (2026, <b>Prix d'excellence</b>). I specialize in <b>AI security</b>, <b>adversarial machine learning</b> and <b>federated learning security</b>. At IVADO I lead the end-to-end build of a secure, trustworthy AI agent for a public-sector client, from the data pipeline and agent harness to the UI/UX.",
     "My dissertation, <i>Detecting and Mitigating Backdoor Attacks in Federated Learning</i>, develops a multi-layer defense that covers every stage of training: trust-aware client selection, pre-training data sanitization, in-training detection, and post-training model cleansing.",
     "Before Polytechnique, I was a research assistant at <b>MBZUAI</b> working on trustworthy and fair federated learning for IoT and smart cities (IEEE ICSC 2024 Best Paper Award), and a part-time faculty member at the <b>Lebanese American University</b>.",
     "Lately I also build open-source security tooling for LLM applications and AI agents: prompt-injection benchmarks, MCP and skill scanners, and agent trace forensics."
@@ -53,7 +53,7 @@ window.SITE = {
 
   news: [
     { date: "Dec 2026", text: "🎓 Graduated with a <b>Ph.D. in Computer Engineering</b> from Polytechnique Montréal, awarded the <b>Prix d'excellence</b>." },
-    { date: "Nov 2026", text: "Joined <b>IVADO</b> as an <b>AI Consultant</b>." },
+    { date: "Nov 2026", text: "Joined <b>IVADO</b> as an <b>AI Consultant</b>, leading a secure, trustworthy AI agent project for a public-sector client." },
     { date: "2026", text: "<i>Mitigating one-to-N backdoor attacks in federated learning</i> published at <b>IEEE FLICS 2026</b>." },
     { date: "2026", text: "<i>Designing federated learning marketplaces</i> published in <b>IEEE TNSE</b>." },
     { date: "2024", text: "🏆 <b>Best Paper Award</b> at the Intelligent Cybersecurity Conference (ICSC 2024), Valencia." }
@@ -75,8 +75,15 @@ window.SITE = {
       role: "AI Consultant",
       org: "IVADO", url: "https://ivado.ca/",
       date: "Nov 2026 – Present", location: "Montréal, Canada",
-      desc: "Advising organizations on trustworthy, secure and responsible adoption of AI.",
-      tags: ["AI Strategy", "AI Security", "Trustworthy AI"]
+      // Government project: keep the client unnamed.
+      desc: "Leading the end-to-end development of a <b>secure, trustworthy AI agent</b> that automates academic credential-equivalence assessments for a public-sector client.",
+      points: [
+        "<b>Data:</b> designed the full data pipeline to ingest, extract, normalize and validate credential documents and equivalence rules.",
+        "<b>Agent:</b> designed the agent architecture and its harness (tools, guardrails and evaluation), with grounded, traceable decisions.",
+        "<b>Security &amp; trust:</b> built in protection against prompt injection and data leakage, with auditable outputs.",
+        "<b>UI/UX:</b> designed the user interface and experience for the people who review the agent's decisions."
+      ],
+      tags: ["LLM Agents", "Agent Harness", "Data Pipelines", "AI Security", "Trustworthy AI", "UI/UX"]
     },
     {
       role: "Doctoral Researcher, AI Security & Federated Learning",

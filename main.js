@@ -203,6 +203,7 @@
           <span class="tl-date">${esc(e.date)}</span>
         </div>
         ${e.desc ? `<p class="tl-desc">${rich(e.desc)}</p>` : ""}
+        ${has(e.points) ? `<ul class="tl-points">${e.points.map((pt) => `<li>${rich(pt)}</li>`).join("")}</ul>` : ""}
         ${tags(e.tags)}
       </div></li>`).join("")}</ol>`);
 
