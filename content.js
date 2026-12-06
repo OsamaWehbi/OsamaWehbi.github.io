@@ -15,7 +15,7 @@ window.SITE = {
     avatar: "assets/me.webp",            // 640x640, metadata stripped
     cv: "assets/Osama_Wehbi_CV.pdf",      // rebuild from cv-source/ when it changes
     email: "osama.wehbi97@gmail.com",
-    citations: "190+",
+    citations: "220+",
     tagline:
       "I help organizations build AI they can trust. My research defends distributed AI against backdoors and poisoning across the whole federated learning lifecycle, from client selection to post-deployment sanitization.",
     socials: [
