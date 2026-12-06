@@ -13,6 +13,9 @@ All content lives in **`content.js`**. Stats, filters, BibTeX and the research p
 - **Photo:** `assets/me.webp` (640×640, metadata stripped). Social preview: `assets/og.jpg` (1200×630).
   Always strip EXIF/GPS from any new photo before committing.
 - **Colours:** `--accent` / `--accent-2` at the top of `styles.css`.
+- **Caching:** GitHub Pages caches files for 10 minutes. `loader.js` fetches `content.js` and `main.js`
+  with a fresh `?v=` tag on each visit, so content edits show up right away. `styles.css`, images and the
+  CV PDF can still take up to 10 minutes (or press Ctrl+F5).
 - After a content update, bump `<lastmod>` in `sitemap.xml`. Renew `Expires` in `.well-known/security.txt` yearly.
 
 Preview locally: `python -m http.server 8765` in this folder, then open http://localhost:8765
