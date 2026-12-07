@@ -64,8 +64,8 @@ window.SITE = {
     intro: "My thesis secures federated learning at every stage of training. Each stage is a separate defense, and together they form one pipeline.",
     stages: [
       { n: 1, name: "Selection",     color: "#a16207", desc: "Choose trustworthy clients with mutual trust, reputation and matching games.", papers: ["CTF", "Mutual Trust", "FedMint"] },
-      { n: 2, name: "Pre-training",  color: "#0f766e", desc: "Find and remove poisoned samples before the model ever trains on them.", papers: [] },
-      { n: 3, name: "In-training",   color: "#1d4ed8", desc: "Detect and suppress malicious updates during aggregation using game theory.", papers: ["One-to-N"] },
+      { n: 2, name: "Pre-training",  color: "#0f766e", desc: "Each client finds and removes poisoned samples from its own data before local training.", papers: ["One-to-N"] },
+      { n: 3, name: "In-training",   color: "#1d4ed8", desc: "Detect and suppress malicious client updates while the global model trains.", papers: [] },
       { n: 4, name: "Post-training", color: "#6d28d9", desc: "Remove backdoors from an already-deployed model through unlearning, without retraining.", papers: [] }
     ]
   },
