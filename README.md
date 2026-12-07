@@ -5,8 +5,9 @@ Personal site. Plain HTML/CSS/JS: no build step, no dependencies, no third-party
 ## Editing
 All content lives in **`content.js`**. Stats, filters, BibTeX and the research pipeline are generated from it.
 
-- **Publications: list only published papers.** `content.js` is public in the repo, so never put
-  manuscripts under (anonymous) review in it, not even commented out.
+- **Publications:** published papers, plus papers under review **only once they are public on arXiv**
+  (`status: "review"` with an `arxiv` link). `content.js` is public in the repo, so never put a manuscript
+  that is not on arXiv in it, not even commented out.
 - **CV:** `assets/Osama_Wehbi_CV.pdf`, built from `cv-source/Osama_Wehbi_CV.tex`
   (`pdflatex Osama_Wehbi_CV.tex`, run twice, then copy the PDF into `assets/`). Keep it public-safe:
   no phone number, no under-review manuscripts.

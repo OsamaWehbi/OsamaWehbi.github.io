@@ -64,9 +64,9 @@ window.SITE = {
     intro: "My thesis secures federated learning at every stage of training. Each stage is a separate defense, and together they form one pipeline.",
     stages: [
       { n: 1, name: "Selection",     color: "#a16207", desc: "Choose trustworthy clients with mutual trust, reputation and matching games.", papers: ["CTF", "Mutual Trust", "FedMint"] },
-      { n: 2, name: "Pre-training",  color: "#0f766e", desc: "Each client finds and removes poisoned samples from its own data before local training.", papers: ["One-to-N"] },
-      { n: 3, name: "In-training",   color: "#1d4ed8", desc: "Detect and suppress malicious client updates while the global model trains.", papers: [] },
-      { n: 4, name: "Post-training", color: "#6d28d9", desc: "Remove backdoors from an already-deployed model through unlearning, without retraining.", papers: [] }
+      { n: 2, name: "Pre-training",  color: "#0f766e", desc: "Each client finds and removes poisoned samples from its own data before local training.", papers: ["FL-PBM", "One-to-N"] },
+      { n: 3, name: "In-training",   color: "#1d4ed8", desc: "Track client behaviour with reputation, incentives and game theory to suppress malicious clients during training.", papers: ["FedBBA"] },
+      { n: 4, name: "Post-training", color: "#6d28d9", desc: "Remove backdoors from the converged global model through machine unlearning, without knowing the trigger.", papers: ["SCRUB-FL"] }
     ]
   },
 
@@ -116,15 +116,35 @@ window.SITE = {
   ],
 
   /* ----------------------------------------------------------------
-     status: "published" (only list published papers)
+     status: "published" | "review" (preprints must already be public on arXiv)
      type:   "journal" | "conference"
      first:  true if you are first author
      short:  short name used by the research pipeline above
      BibTeX is generated automatically for every entry.
      ---------------------------------------------------------------- */
   publications: [
-    // Only published papers. Manuscripts under (anonymous) review are intentionally NOT listed:
-    // this file is public on GitHub, so do not add them here, even commented out.
+    // Papers under review appear only once they are public on arXiv.
+    {
+      short: "SCRUB-FL", first: true, type: "journal", status: "review", year: 2026,
+      title: "SCRUB-FL: Sanitizing and Cleansing Representations via Unlearning of Backdoors",
+      authors: "O. Wehbi, S. Arisdakessian, O. Abdel Wahab, A. Mourad, H. Otrok",
+      venue: "arXiv preprint arXiv:2606.22700",
+      links: { arxiv: "https://arxiv.org/abs/2606.22700" }
+    },
+    {
+      short: "FL-PBM", first: true, type: "journal", status: "review", year: 2026,
+      title: "FL-PBM: Pre-Training Backdoor Mitigation for Federated Learning",
+      authors: "O. Wehbi, S. Arisdakessian, O. Abdel Wahab, A. Mourad, H. Otrok, J. Bentahar",
+      venue: "arXiv preprint arXiv:2603.28673",
+      links: { arxiv: "https://arxiv.org/abs/2603.28673" }
+    },
+    {
+      short: "FedBBA", first: true, type: "journal", status: "review", year: 2026,
+      title: "Mitigating Backdoor Attacks in Federated Learning Using PPA and MiniMax Game Theory",
+      authors: "O. Wehbi, S. Arisdakessian, O. Abdel Wahab, A. Avila, A. Mourad, H. Otrok",
+      venue: "arXiv preprint arXiv:2603.28652",
+      links: { arxiv: "https://arxiv.org/abs/2603.28652" }
+    },
     {
       short: "One-to-N", first: true, type: "conference", status: "published", year: 2026,
       title: "Mitigating One-to-N Backdoor Attacks in Federated Learning",

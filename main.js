@@ -172,15 +172,15 @@
   if (has(PUBS)) {
     const pub = PUBS.filter((x) => x.status === "published");
     const pendingCount = PUBS.length - pub.length;
-    const journals = PUBS.filter((x) => x.type === "journal").length;
-    const firsts = PUBS.filter((x) => x.first).length;
+    const journals = pub.filter((x) => x.type === "journal").length;
+    const firsts = pub.filter((x) => x.first).length;
     const awards = PUBS.filter((x) => x.award).length;
     const filters = [["all", "All"], ["first", "First author"]]
       .concat(pendingCount ? [["published", "Published"], ["pending", "Under review"]] : [])
       .concat([["journal", "Journals"], ["conference", "Conferences"]]);
     add("publications", "Publications", `
       <div class="stats">
-        <div class="stat stat-dark"><b>${pub.length}</b><span>peer-reviewed papers</span><small>${journals} journals · ${PUBS.length - journals} conferences</small></div>
+        <div class="stat stat-dark"><b>${pub.length}</b><span>peer-reviewed papers</span><small>${journals} journals · ${pub.length - journals} conferences</small></div>
         <div class="stat"><b>${firsts}</b><span>first-author</span><small>IEEE journals &amp; conferences</small></div>
         <div class="stat"><b>${esc(p.citations || "–")}</b><span>citations</span><small>Google Scholar</small></div>
         <div class="stat"><b>${awards}</b><span>best paper award${awards === 1 ? "" : "s"}</span><small>${PUBS.filter((x) => x.award).map((x) => ((x.venue.match(/\(([^)]+)\)/) || [, ""])[1] + " " + x.year).trim()).map(esc).join(", ") || "&nbsp;"}</small></div>
