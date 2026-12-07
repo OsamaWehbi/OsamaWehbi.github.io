@@ -10,7 +10,7 @@ All content lives in **`content.js`**. Stats, filters, BibTeX and the research p
   that is not on arXiv in it, not even commented out.
 - **CV:** `assets/Osama_Wehbi_CV.pdf`, built from `cv-source/Osama_Wehbi_CV.tex`
   (`pdflatex Osama_Wehbi_CV.tex`, run twice, then copy the PDF into `assets/`). Keep it public-safe:
-  no phone number, no under-review manuscripts.
+  no phone number, and under-review papers only once they are on arXiv (same rule as `content.js`).
 - **Photo:** `assets/me.webp` (640×640, metadata stripped). Social preview: `assets/og.jpg` (1200×630).
   Always strip EXIF/GPS from any new photo before committing.
 - **Colours:** `--accent` / `--accent-2` at the top of `styles.css`.
