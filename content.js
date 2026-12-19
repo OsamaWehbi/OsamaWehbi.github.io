@@ -14,7 +14,7 @@ window.SITE = {
     location: "Montréal, Canada",
     avatar: "assets/me.webp",            // 640x640, metadata stripped
     cv: "assets/Osama_Wehbi_CV.pdf",      // rebuild from cv-source/ when it changes
-    email: "osama.wehbi97@gmail.com",
+    email: "osama.wehbi97@outlook.com",
     citations: "220+",
     tagline:
       "I help organizations build AI they can trust. My research defends distributed AI against backdoors and poisoning across the whole federated learning lifecycle, from client selection to post-deployment sanitization.",
@@ -22,7 +22,7 @@ window.SITE = {
       { label: "Google Scholar", icon: "scholar",  url: "https://scholar.google.com/citations?user=6AMEO3cAAAAJ&hl=en" },
       { label: "GitHub",         icon: "github",   url: "https://github.com/OsamaWehbi" },
       { label: "LinkedIn",       icon: "linkedin", url: "https://www.linkedin.com/in/osama-wehbi" },
-      { label: "Email",          icon: "mail",     url: "mailto:osama.wehbi97@gmail.com" }
+      { label: "Email",          icon: "mail",     url: "mailto:osama.wehbi97@outlook.com" }
     ]
   },
 
